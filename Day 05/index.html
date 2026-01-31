@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+</head>
+<body>
+    <h1>Login Form</h1>
+    <fieldset>
+        <legend><b>Personal Details</b></legend>
+        <form action="">
+        <table>
+            <tr>
+            <td><label for="fname">First Name: </label></td>
+            <td><input type="text" name="fname" id="fname" placeholder="Ex:Srivani" required maxlength="15"></td>
+            </tr>
+            <tr>
+            <td><label for="sname">surname: </label></td>
+            <td><input type="text" name="sname" id="sname" placeholder="Ex:G" maxlength="15"></td>
+            </tr>
+            <tr>
+            <td><label for="mobno">Mobile Number: </label></td>
+            <td><input type="tel" name="mobno" id="mobno" placeholder="Ex:987-897-0987"></td>
+            </tr>
+            <tr>
+            <td> <label for="email">Email Id: </label></td>
+            <td><input type="email" name="email" id="email" placeholder="Ex: srivani@gmail.com"></td>
+            </tr>
+            <tr>
+            <td><label for="password">Password: </label></td>
+            <td><input type="password" name="password" id="password" minlength="8" placeholder="min 8 characters" ></td>
+            </tr>
+            <tr>
+            <td><label for="cpassword">Confirm Password: </label></td>
+            <td><input type="password" name="cpassword" id="cpassword" minlength="8" placeholder="min 8 characters"></td>
+            </tr>
+            <tr>
+            <td><label for="dob">Date of Birth: </label></td>
+            <td><input type="date" name="dob" id="dob"></td>
+            </tr>
+            <tr>
+            <td><label for="age">Age: </label></td>
+            <td><input type="number" name="age" id="age" min="18" max="60"></td>
+            </tr>
+            <tr>
+            <td><label for="gender">Gender: </label></td>
+            <td><input type="radio" value="Male" name="gender" id="gender">
+                <label for="Male">Male</label>
+                <input type="radio" value="Female" name="gender" id="gender">
+                <label for="Female">Female</label>
+                <input type="radio" value="Others" name="gender" id="gender">
+                <label for="Others">Others</label></td>
+            </tr>
+            <tr>
+            <td><label for="country">Country: </label></td>
+            <td><select name="country" id="country">
+            <option value="INDIA">INDIA</option>
+            <option value="USA">USA</option>
+            <option value="UK">UK</option>
+            <option value="JAPAN">JAPAN</option>
+            <option value="CHINA">CHINA</option>
+            </select></td>
+            </tr>
+            <tr>
+            <td><label for="picture">Upload picture</label></td>
+            <td><input type="file" name="picture" id="picture"></td>
+            </tr>
+            <tr>
+            <td><input type="reset"></td>
+            </tr>
+        </table>
+    </fieldset>
+    </form>
+    <fieldset>
+        <legend><b>Course Details</b></legend>
+        <form action="">
+            <label for="course">Select Course</label> <br>
+            <select name="course" id="course">
+                <option value="Python Full Stack">Python Full Stack</option>
+                <option value="Java Full Stack">Java Full Stack</option>
+                <option value="HTML">HTML</option>
+                <option value="CSS">CSS</option>
+                <option value="SQL">SQL</option>
+            </select> <br>
+            <label for="mode">Delivery Mode: </label>
+            <input type="radio" value="ONLINE" name="mode" id="mode">
+            <label for="mode">ONLINE</label>
+            <input type="radio" value="OFFLINE" name="mode" id="mode">
+            <label for="mode">OFFLINE</label> <br> <br>
+            <label for="institute">INSTITUTE NAME:</label>
+            <input type="text" value="TAP ACADEMY" name="institute" id="institute"><br> <br>
+            <label for="level">Choose your present Coding knowledge level: </label> <br>
+            <input type="range" name="level" id="level"> <br>
+            <label for="comments">Comments</label> <br>
+            <textarea name="comments" id="comments" rows="5" cols="50"></textarea>
+    </fieldset>
+    <br>
+    <input type="submit">
+    </form>
+    </body>
+</html>

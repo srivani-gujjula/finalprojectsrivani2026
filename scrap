@@ -1,0 +1,18 @@
+<td><center>🎥</center><hr><h3>PROJECT 01</h3><h2>Multimedia Blog</h2>
+            <p>Tags:audio, video, source, img, poster, controls, pre, mark, del, ins, abbr, strong,em</p>
+        <a href="./Day 01/index.html">➡️View My Project</a></td>
+        <td align="center"><center>📑</center><hr><h3>PROJECT 02</h3><h2>life &Skills portfolio</h2>
+        <p>Tags:ol(type 1/A/I/a/i), ul(disc,square,circle),li,dl,dt,dd,nested lists</p><a href="./Day 02/index.html">➡️View My Project</a></td>
+        <td align="center"><center>📊</center><hr><h3>PROJECT 03</h3><h2>Course Time Table</h2><p>Tags:table,caption,thead,tbody,tr,th,td,rowspan,colspan,border,cellpadding</p>
+            <a href="./Day 03/index.html">➡️View My Project</a></td>
+    </tr>
+    <tr><td align="center"><center>💻</center><hr><h3>PROJECT 04</h3><h2>Developer Portfolio</h2>
+            <p>Tags: nav,section,blockquote,cite,q,address,figure,summary,footer,abbr,mark,code,sub,sup</p>
+        <a href="./Day 04/index.html">➡️View My Project</a></td>
+        <td align="center"><center>📝</center><hr><h3>PROJECT 04</h3><h2>Registration Form</h2>
+            <p>Tags: form,fieldset,legend,label,input,select,
+                option,optgroup,datalist,textarea,button,output,progress,meter</p>
+        <a href="./Day 05/index.html">➡️View My Project</a></td>
+        <td align="center"><center>🌍</center><hr><h3>PROJECT 05</h3><h2>Travel Guide</h2>
+            <p>Tags: header,nav,main,section,article,footer,
+                iframe(google maps embedded),img,form,input,textarea,button</p><a href="./Day 06/index.html">➡️View My Project</a></td>
